@@ -21,9 +21,10 @@ Temperatures were corrected in the app on 2026-11-21. The Nov 16 and Nov 21 15:2
 | 11-16 15:00 | 4 | 11 | 18.5 | 40.1 | 28 s | 90 | 1.60 | 1 | Dark, bitter, drinkable | n/a |
 | 11-21 15:26 | 9 | 11 | 19 | 42.5 | 35 s | 90 | 1.38 | -1 | Dark, bitter, undrinkable | Grind 11.5, stop at 38–39 g, 92 °C |
 | 11-21 16:58 | 9 | 11.5 | 19 | 37.8 | 24 s | 92 | 1.76 | 0 | Flat, dark, bitter-ish | 95 °C, all else the same (the 5★ recipe) |
-| 11-28 14:29 | 16 | 11.5 | 19 | 39.4 | 26 s | 95* | 1.70 | 1 | Uneven, better than the last | Better puck prep |
-| 11-28 14:43 | 16 | 11.5 | 19 | 38.1 | 27 s | 95* | 1.68 | 1 | More even, still dark | **Yield about 42 g (1:2.2)**, all else the same |
+| 11-28 14:29 | 16 | 11.5 | 19 | 39.4 | 26 s | 95 | 1.70 | 1 | Uneven, better than the last | Better puck prep |
+| 11-28 14:43 | 16 | 11.5 | 19 | 38.1 | 27 s | 95 | 1.68 | 1 | More even, still dark | Yield about 42 g (1:2.2), all else the same |
+| 11-28 15:30 | 16 | 11.5 | 19 | 42.1 | 27 s | 95 | 2.04 | 2 | Better, drinkable, still on the dark side | **Yield about 44 g (1:2.3)** |
 
-\* Logged as 92 °C in the app. The user confirmed 95 °C.
+Temperatures for the 11-28 14:29 and 14:43 shots were corrected in the app from 92 °C to 95 °C.
 
-The 5★ recipe at 95 °C was reproduced on 11-28 (shot #5, almost the same weight curve) and still tasted dark. The gap comes from the bag (most likely a darker roast), not the recipe. The next lever is the ratio.
+The 5★ recipe at 95 °C was reproduced on 11-28 (shot #5, almost the same weight curve) and still tasted dark. The gap comes from the bag (most likely a darker roast), not the recipe. Stretching the ratio to 1:2.2 raised the rating to 2. **Best for this bag so far:** 11.5 · 19 → 42 g · 27 s · 95 °C. Next, try 1:2.3.
