@@ -3,7 +3,7 @@
 - **Roaster:** Maven
 - **Origin / process:** Colombia (Huila; logged in the app as "Hula, Columbia"), seasonal micro-lot, single origin. Process not recorded.
 - **Roast level:** not recorded (roasted for espresso)
-- **Roast date:** **not recorded in the app.** Please add it, so days off roast can be tracked.
+- **Roast date:** about 2026-11-09 (**estimate**: no date on the bag). That is about 21 days off roast on 2026-11-30.
 - **Opened:** not recorded
 - **Bag:** 240 g
 - **Roaster's tasting notes:** lemongrass, light cinnamon, light body, tea-like sweetness
