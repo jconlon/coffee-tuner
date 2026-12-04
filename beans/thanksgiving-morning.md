@@ -11,12 +11,15 @@
 ## Roaster's suggested recipe
 18.5 g in → 40 g out (1:2.16), 200 °F (93.3 °C), 25–27 s.
 
-## Best recipe so far
+## Final recipe (dialed in 2026-12-04, issue #2 closed)
 | Dose | Yield | Ratio | Grind (DF64) | Time | Temp | Pre-infusion | Basket |
 |------|-------|-------|--------------|------|------|--------------|--------|
-| 18.5 g | 41.1 g | 1:2.22 | 11 | 30 s | 93 °C | not recorded | double |
+| 18.5 g | 41–42 g | 1:2.2–2.3 | 11 | 29–31 s | 93 °C | not recorded | 58 mm double, no puck screen |
 
-Tasting notes: "Very good" (rated 5, 2026-11-30, shot 2). **Confirmed on 2026-12-01:** the normal shots at grind 11 were rated 5, 4, 4, 5, 5 and 3 (updated 2026-12-04). The remaining variation comes from puck prep.
+- **Target curve:** about 7 g at 10 s, 24 g at 20 s, 41 g at 30 s, with first drip about 1–2 s after the scale starts (shots 2 and 9).
+- **Results at grind 11:** 7 normal shots rated 5, 4, 4, 5, 5, 3 and 5. Shot 4 was thrown out because of channeling.
+- **Puck prep matters most for this coffee.** WDT to the edges, a level bed and a level tamp. When prep slipped, the shot rushed early (shots 3 and 6) or ran tight (shot 8).
+- **For the next bag:** start at grind 11 · 18.5 → 41 g · 93 °C. A fresher bag will probably need a slightly coarser grind.
 
 ## Dial-in history
 Tracked in GitHub issue #2. First shot: roaster recipe (18.5 → 40 g, 93 °C, 25–27 s) at grind 10.
@@ -30,7 +33,8 @@ Tracked in GitHub issue #2. First shot: roaster recipe (18.5 → 40 g, 93 °C, 2
 | 12-01 16:53 | 11 | 18.5 | 41.3 (1:2.23) | 30 s | 93 | Rated 4. Looked uneven but good; curve almost matches shot 2 | No change: steady puck prep |
 | 12-02 15:12 | 11 | 18.5 | 38.8 (1:2.10) | 34 s | 93 | Rated 5. Good, "could use a little tweak"; early rush, then slow (CV 0.25) | Keep the recipe; optional tweak by taste |
 | 12-03 14:56 | 11 | 18.5 | 41.3 (1:2.23) | 29 s | 93 | Rated 5. "Good." Small early rush, then steady | No change |
-| 12-04 16:11 | 11 | 18.5 | 41.9 (1:2.26) | 43 s | 93 | Rated 3. Looked uneven; brown spots on the basket bottom; slow from the start | **No change (not frozen): check the dial, careful WDT** |
+| 12-04 16:11 | 11 | 18.5 | 41.9 (1:2.26) | 43 s | 93 | Rated 3. Looked uneven; brown spots on the basket bottom; slow from the start | No change (not frozen): check the dial, careful WDT |
+| 12-04 16:29 | 11 | 18.5 | 42.5 (1:2.30) | 31 s | 93 | Rated 5. Even visual flow, no dark spots; curve nearly matches shot 2 | **Dialed in: issue closed** |
 
 Shot 1 note: grind 10 is much too fine (3 g at 10 s, 8.7 g at 20 s, main flow 1.06 g/s). The short ratio tasted good.
 
