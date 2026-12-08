@@ -30,4 +30,6 @@ Tracked in GitHub issue #3.
 
 | Date | Grind | Dose | Yield | Time | Temp | Taste | Next change |
 |------|-------|------|-------|------|------|-------|-------------|
-| 12-08 15:45 | 11 | −0.6 (not recorded) | 39.7 | 34 s | 93 | Rated 3. "Okay, more on the dark side than medium roast"; even puck, about 4–5 s behind the 5★ curve | **Grind 12** |
+| 12-08 15:45 | 11 | −0.6 (not recorded) | 39.7 | 34 s | 95 (logged as 93) | Rated 3. "Okay, more on the dark side than medium roast"; even puck, about 4–5 s behind the 5★ curve | **Grind 12, keep 95 °C** |
+
+Shot 1 note: the app shows 93 °C, but the shot was pulled at **95 °C**. The temperature field was left from Thanksgiving Morning (corrected by the user on 2026-12-08). The dose was logged as −0.6 g.
