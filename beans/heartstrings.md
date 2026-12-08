@@ -30,6 +30,6 @@ Tracked in GitHub issue #3.
 
 | Date | Grind | Dose | Yield | Time | Temp | Taste | Next change |
 |------|-------|------|-------|------|------|-------|-------------|
-| 12-08 15:45 | 11 | −0.6 (not recorded) | 39.7 | 34 s | 95 (logged as 93) | Rated 3. "Okay, more on the dark side than medium roast"; even puck, about 4–5 s behind the 5★ curve | **Grind 12, keep 95 °C** |
+| 12-08 15:45 | 12 (logged as 11) | −0.6 (not recorded) | 39.7 | 34 s | 95 (logged as 93) | Rated 3. "Okay, more on the dark side than medium roast"; even puck, about 4–5 s behind the 5★ curve | **Grind 12.5** |
 
-Shot 1 note: the app shows 93 °C, but the shot was pulled at **95 °C**. The temperature field was left from Thanksgiving Morning (corrected by the user on 2026-12-08). The dose was logged as −0.6 g.
+Shot 1 note: the app shows grind 11 and 93 °C, but the shot was pulled at **grind 12 and 95 °C**, the suggested starting recipe. Both fields were filled in from Thanksgiving Morning (corrected by the user on 2026-12-08, and being fixed in the app). The dose was logged as −0.6 g. At the same settings as the last bag's 5★ shot, this fresher bag (13 vs 19 days off roast) ran 4–5 s slower and tasted dark.
