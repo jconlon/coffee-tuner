@@ -17,7 +17,7 @@
 | 18.5 g | 41–42 g | 1:2.2–2.3 | 11 | 29–31 s | 93 °C | not recorded | 58 mm double, no puck screen |
 
 - **Target curve:** about 7 g at 10 s, 24 g at 20 s, 41 g at 30 s, with first drip about 1–2 s after the scale starts (shots 2 and 9).
-- **Results at grind 11:** 8 normal shots rated 5, 4, 4, 5, 5, 3, 5 and 5 (the last pulled after the issue was closed). Shot 4 was thrown out because of channeling.
+- **Results at grind 11:** 10 normal shots rated 5, 4, 4, 5, 5, 3, 5, 5, 5 and 5 (the last 3 pulled after the issue was closed). **Bag finished 2026-12-08**, 29 days off roast, with the recipe still holding. Shot 4 was thrown out because of channeling.
 - **Puck prep matters most for this coffee.** WDT to the edges, a level bed and a level tamp. When prep slipped, the shot rushed early (shots 3 and 6) or ran tight (shot 8).
 - **For the next bag:** start at grind 11 · 18.5 → 41 g · 93 °C. A fresher bag will probably need a slightly coarser grind.
 
@@ -36,6 +36,8 @@ Tracked in GitHub issue #2. First shot: roaster recipe (18.5 → 40 g, 93 °C, 2
 | 12-04 16:11 | 11 | 18.5 | 41.9 (1:2.26) | 43 s | 93 | Rated 3. Looked uneven; brown spots on the basket bottom; slow from the start | No change (not frozen): check the dial, careful WDT |
 | 12-04 16:29 | 11 | 18.5 | 42.5 (1:2.30) | 31 s | 93 | Rated 5. Even visual flow, no dark spots; curve nearly matches shot 2 | Dialed in: issue closed |
 | 12-05 15:03 | 11 | 18.6 | 41.1 (1:2.21) | 33 s | 93 | Rated 5. "Little dark aftertaste"; early rush again (3.9 g at 3 s), then slow | Keep the recipe; if the aftertaste comes back on an even shot, stop at 39–40 g |
+| 12-07 15:42 | 11 | 18.6 | 41.9 (1:2.25) | 31 s | 93 | Rated 5. No note; curve tracks shot 2 from 15 s | No change |
+| 12-08 14:00 | 11 | 18.6 | 41.2 (1:2.22) | 39 s | 93 | Rated 5. "Good, but not as great as the best"; early rush, then tight (CV 0.27) | **Bag finished** |
 
 Shot 1 note: grind 10 is much too fine (3 g at 10 s, 8.7 g at 20 s, main flow 1.06 g/s). The short ratio tasted good.
 

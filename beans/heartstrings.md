@@ -1,0 +1,32 @@
+# Heartstrings
+
+- **Roaster:** Wonderstate
+- **Origin / process:** an Ethiopian blend according to the first bag's note (2026-06-29 roast): 80% Worka Chelbessa washed, 20% Ayla Bombe natural. The current bag (2026-11-25 roast) is logged as **single origin** with no note. Check the bag to see whether the blend has changed.
+- **Roast level:** not recorded
+- **Roast date:** current bag 2026-11-25
+- **Opened:** not recorded
+- **Bag:** 297–298 g, about 15 doses at 19 g
+
+## Best recipe so far
+| Dose | Yield | Ratio | Grind (DF64) | Time | Temp | Pre-infusion | Basket |
+|------|-------|-------|--------------|------|------|--------------|--------|
+| 19.1 g | 39.1 g | 1:2.05 | 12 | 30 s | 95 °C | not recorded | double |
+
+From the 2026-09-29 bag, shot on 2026-10-18 at 19 days off roast: rated 5, the only 5 across the earlier bags. That bag's other shots at grind 12 were rated 4, 4, 2, 4 and 3. Toward the end of the bag, grind 13 (22–27 s) rated 4 consistently.
+
+## Earlier bags (before the GitHub dial-in issues)
+All shots were at 19–19.2 g and 95 °C, at about 1:2.0–2.4. Ratings exclude 0 (not rated).
+
+| Bag (roast date) | Shots | Dates | Days off roast | Grinds | Ratings | Notes |
+|---|---|---|---|---|---|---|
+| 2026-06-29 | 13 | 07-13 → 07-23 | 14–24 | 12.5 → 12 / 13 | mostly 4 | Steady 4s at grind 12, 25–37 s. The last shot was blended with Orinoco (rated 2). |
+| 2026-09-21 | 15 | 09-29 → 10-14 | 8–23 | 8 → 12 → 11 | 3–4 | Puck screens were used in some shots ("screen filter", "upside down hole filter"). |
+| 2026-09-29 | 13 | 10-14 → 10-24 | 15–25 | 11 → 12 → 13 | 3–5 | The 5★ at grind 12 (10-18). Moved coarser to 13 at 21–25 days, and rated 4 at 22–27 s. |
+
+**The grind numbers may not compare across bags.** On 2026-10-01, the 09-21 bag went from grind 8 (29–30 s) to grind 12 (26 s) between shots 11 minutes apart. A 4-step jump should have changed the time much more than that. Toldopamba was also at grind 8 in September. This suggests the dial or the zero point changed around then, but `notes/equipment-log.md` doesn't record it. Treat October 2026 onward (grind 11–13) as comparable with today's dial, where Thanksgiving Morning ran at 11. Treat the earlier numbers as unknown.
+
+## Dial-in history: 2026-11-25 bag
+Tracked in GitHub issue #3.
+
+| Date | Grind | Dose | Yield | Time | Temp | Taste | Next change |
+|------|-------|------|-------|------|------|-------|-------------|
