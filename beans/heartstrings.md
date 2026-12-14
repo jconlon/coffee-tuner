@@ -1,7 +1,7 @@
 # Heartstrings
 
 - **Roaster:** Wonderstate
-- **Origin / process:** an Ethiopian blend according to the first bag's note (2026-06-29 roast): 80% Worka Chelbessa washed, 20% Ayla Bombe natural. The current bag (2026-11-25 roast) is logged as **single origin** with no note. Check the bag to see whether the blend has changed.
+- **Origin / process:** an Ethiopian blend according to the first bag's note (2026-06-29 roast): 80% Worka Chelbessa washed, 20% Ayla Bombe natural. The current bag (2026-11-25 roast) is **also a blend** (user confirmed on 2026-12-13), even though the app logs it as single origin.
 - **Roast level:** not recorded
 - **Roast date:** current bag 2026-11-25
 - **Opened:** not recorded
@@ -30,6 +30,7 @@ Tracked in GitHub issue #3.
 
 | Date | Grind | Dose | Yield | Time | Temp | Taste | Next change |
 |------|-------|------|-------|------|------|-------|-------------|
-| 12-08 15:45 | 12 (logged as 11) | −0.6 (not recorded) | 39.7 | 34 s | 95 (logged as 93) | Rated 3. "Okay, more on the dark side than medium roast"; even puck, about 4–5 s behind the 5★ curve | **Grind 12.5** |
+| 12-08 15:45 | 12 | 19 | 39.7 | 34 s | 95 | Rated 3. "Okay, more on the dark side than medium roast"; even puck, about 4–5 s behind the 5★ curve | **Grind 12.5** |
+| 12-13 13:30 | 12.5 | 19 | 40.5 | 33 s | 95 | Rated 3. "Better, could potentially be tuned better"; even puck, about 1 s behind the 5★ curve (38.2 g at 30 s vs 39.1 g) | **Grind 13** |
 
-Shot 1 note: the app shows grind 11 and 93 °C, but the shot was pulled at **grind 12 and 95 °C**, the suggested starting recipe. Both fields were filled in from Thanksgiving Morning (corrected by the user on 2026-12-08, and being fixed in the app). The dose was logged as −0.6 g. At the same settings as the last bag's 5★ shot, this fresher bag (13 vs 19 days off roast) ran 4–5 s slower and tasted dark.
+Shot 1 note: the app first showed grind 11, 93 °C and −0.6 g, all carried over from Thanksgiving Morning. The shot was actually pulled at **grind 12, 95 °C and 19 g**, the suggested starting recipe, and the app has since been corrected. At the same settings as the last bag's 5★ shot, this fresher bag (13 vs 19 days off roast) ran 4–5 s slower and tasted dark.
