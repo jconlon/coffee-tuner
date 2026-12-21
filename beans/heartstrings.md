@@ -34,5 +34,16 @@ Tracked in GitHub issue #3.
 | 12-13 13:30 | 12.5 | 19 | 40.5 | 33 s | 95 | Rated 3. "Better, could potentially be tuned better"; even puck, about 1 s behind the 5★ curve (38.2 g at 30 s vs 39.1 g) | **Grind 13** |
 | 12-14 16:10 | 13 | 19 | 32.2 | 20 s | 95 | Rated 3. Stopped early by mistake (1:1.7, "a ristretto?"), drinkable; ran fast, 16.1 g at 10 s | Repeat grind 13 to full yield |
 | 12-15 15:12 | 13 | 19 | 42.5 | 27 s | 95 | Rated 3. "On the sour side"; even puck, 3–4 s ahead of the 5★ curve | **Grind 12.5, yield about 42 g** (12.75 can't be set: no dial marks between whole numbers, see issue #4) |
+| 12-15 15:50 | 12.5 | 19 | 43.9 | 24 s | 95 | Rated 4, fresh. "Brighter, good"; ran much faster than #2 at the same grind (2.02 g/s), even puck | Repeat 12.5 → 42–43 g |
+| 12-16 13:19 | 12.5 | 19.1 | 42 | 34 s | 95 | Rated 2, **first frozen dose**. Sour; uneven flow (CV 0.28) | Same recipe, careful puck prep |
+| 12-16 | – | – | – | – | – | Frozen dose spilled, not logged | – |
+| 12-16 14:59 | 12.5 | 18.9 | 43 | 35 s | 95 | Rated 4, frozen. "That was good" | Same |
+| 12-17 14:42 | 12.5 | 19 | 43.1 | 31 s | 95 | Rated 4, frozen. "Good"; on the 5★ curve | Same |
+| 12-17 16:01 | 12.5 | 19.1 | 42.3 | 29 s | 95 | Rated 4, frozen. "Also good" | Same |
+| 12-18 15:16 | 12.5 | 19.1 | 42 | 34 s | 95 | Rated 3, frozen. "A little more dark"; uneven flow (CV 0.28) | Same, careful puck prep |
+| 12-18 16:14 | 12.5 | 19.1 | 42.2 | 40 s | 95 | Rated 3, frozen. "Little dark and bitter" (first logged as sour); slow from the start | **Yield about 40 g** |
+| 12-19 14:52 | 12.5 | 19 | 40.8 | 38 s | 95 | Rated 4, frozen. "Better, more balanced" | Repeat; then try grind 13 at 40 g (3 doses left) |
+
+**Current recipe for this bag:** grind 12.5 · 19 g → 40–43 g · 95 °C, from frozen doses. Shots #6–#12 were all frozen. From #11 on, Beanconqueror's Profile field marks them "Frozen beans".
 
 Shot 1 note: the app first showed grind 11, 93 °C and −0.6 g, all carried over from Thanksgiving Morning. The shot was actually pulled at **grind 12, 95 °C and 19 g**, the suggested starting recipe, and the app has since been corrected. At the same settings as the last bag's 5★ shot, this fresher bag (13 vs 19 days off roast) ran 4–5 s slower and tasted dark.

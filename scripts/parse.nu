@@ -67,6 +67,7 @@ def main [] {
             rating: ($r | get -o rating)
             flow_profile: ($r | get -o flow_profile)
             note: ($r | get -o note)
+            profile: ($r | get -o pressure_profile)  # free text; the user marks frozen doses "Frozen beans"
         }
     } | insert ratio {|r|
         if ($r.dose_g | default 0) > 0 and ($r.yield_g | default 0) > 0 { ($r.yield_g / $r.dose_g) | math round -p 2 } else { null }

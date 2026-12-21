@@ -115,13 +115,13 @@ Inside each zip: `Beanconqueror.json`, plus chunk files `Beanconqueror_Brews_N.j
 |------|--------------|
 | `just inbox [--no-parse]` | Import the newest `~/Downloads/Beanconqueror*.zip` (sent with KDE Connect) and parse it |
 | `just import <file>` | Import an export that is already on this computer |
-| `just parse` | Flatten the newest import into `data/derived/beans.csv` and `brews.csv`. Bag columns: `coffee` (trimmed name), `roaster` (trimmed), `bean_uuid` (the bag), `roast_date` (local date), `days_off_roast` (brews only) |
+| `just parse` | Flatten the newest import into `data/derived/beans.csv` and `brews.csv`. Bag columns: `coffee` (trimmed name), `roaster` (trimmed), `bean_uuid` (the bag), `roast_date` (local date), `days_off_roast` (brews only), `profile` (the app's Profile field, which the user sets to `Frozen beans` for frozen doses; from 2026-12-18) |
 | `just flows` | Turn flow profiles into `data/derived/shots.csv`: per shot `main_flow_gps` (g/s between 20–80% of the final weight), `flow_cv` (flow steadiness), `flow_spikes` (readings above 2× the mean, a sign of gushing or channeling), `t_to_95pct_s`, `scale_final_g` |
 | `just brews [bean] [n]` | Show the last *n* brews, optionally filtered by part of a bean name (e.g. `just brews ethiopia 10`) |
 | `just new-bean "<name>"` | Create `beans/<slug>.md` from the template |
 | `just beans` | List bean files |
 
-Field names in `scripts/parse.nu` were **checked against a real export** on 2026-11-21: `grind_size` (a string, e.g. `"12.5"`), `grind_weight` (dose), `brew_beverage_quantity` (yield), `brew_time` (s), `brew_temperature` (often 0, meaning not recorded), `rating`, `note`, `bean` (uuid → BEANS), `mill` and `method_of_preparation` (uuids; only one of each: DF64 Gen 2, MiiCoffee Apex V2). Flow curves are summarized by `scripts/flows.nu`.
+Field names in `scripts/parse.nu` were **checked against a real export** on 2026-11-21: `grind_size` (a string, e.g. `"12.5"`), `grind_weight` (dose), `brew_beverage_quantity` (yield), `brew_time` (s), `brew_temperature` (often 0, meaning not recorded), `rating`, `note`, `pressure_profile` (the app's Profile field; the Apex has no pressure profiling, so the user uses it to mark frozen doses), `bean` (uuid → BEANS), `mill` and `method_of_preparation` (uuids; only one of each: DF64 Gen 2, MiiCoffee Apex V2). Flow curves are summarized by `scripts/flows.nu`.
 
 Data quirks to handle when analyzing:
 - **Coffee vs. bag.** Each BEANS entry is one **bag**, meaning one roast batch, identified by its uuid and roast date. Bags whose names match once surrounding spaces are trimmed (`"Apollo"`, `"Apollo "`; roaster names have stray spaces too) are the **same coffee** from different roast batches. Group by the trimmed name and roaster to compare across bags. Use a previous bag's best recipe as the starting point for a new bag, but expect it to vary (roast level, density, age) and dial in each bag on its own. Never pool shots from different bags as if they were one bag.
